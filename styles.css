@@ -1,0 +1,110 @@
+
+body {
+    background: #f5f7fa;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+
+.hero-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 4px solid black;
+    object-fit: cover;
+    margin-top: 40px;
+}
+
+.hero h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.descripcion {
+    max-width: 600px;
+    margin: 10px auto;
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.5;
+}
+
+
+.btn {
+    background: #0066ff;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #004bcc;
+}
+
+
+#Proyectos {
+    padding: 40px;
+}
+
+#Proyectos h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+
+.proyectos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 0 40px;
+}
+
+
+.caja-Proyectos {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.2s;
+}
+
+.caja-Proyectos:hover {
+    transform: translateY(-5px);
+}
+
+.caja-Proyectos h3 {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    color: #002b80;
+}
+
+.caja-Proyectos p {
+    font-size: 0.95rem;
+    color: #444;
+}
+
+/* Botón ver */
+.ver-btn {
+    background: #0066ff;
+    color: white;
+    padding: 6px 12px;
+    font-size: 0.9rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.ver-btn:hover {
+    background: #004bcc;
+}
+
+
+.cv-container {
+    margin: 40px 0;
+}
